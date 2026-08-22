@@ -1,0 +1,43 @@
+# ===== 编译产物 / 构建中间文件 (Keil / STM32 / GCC) =====
+*.o
+*.axf
+*.hex
+*.bin
+*.map
+*.bak
+*.dep
+*.crf
+*.d
+*.i
+*.lst
+*.iex
+*.htm
+*.build_log.htm
+*.tra
+objects/
+Listings/
+Output/
+Debug/
+Release/
+build/
+cmake-build-*/
+*.uvoptx.bak
+*.uvprojx.bak
+*.uvguix.*
+
+# ===== 操作系统 / 编辑器垃圾 =====
+Thumbs.db
+.DS_Store
+desktop.ini
+ehthumbs.db
+*~
+
+# ===== IDE / 编辑器 =====
+.vscode/
+.idea/
+*.swp
+*.suo
+
+# ===== 已有独立 git 仓库(嵌套) =====
+embed-ai-tool/
+
